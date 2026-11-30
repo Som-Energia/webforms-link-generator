@@ -8,7 +8,8 @@
 - IMP: Display generator cards in two columns on desktop and one column on mobile.
 - DOC: Extend in-app help with activist-sponsored links, predefined sponsor data, and accurate expiration options for all generator cards.
 - TEST: Cover sponsor authentication, fixed upstream payloads, expiration validation, custom destinations, hidden fields, token-type query parameters, and updated help content.
-- CI: Added environment variables `ACTIVIST_SPONSOR_VAT` and `ACTIVIST_SPONSOR_CODE` in `apps/backend/.env.example`.
+- CI: Add environment variables `ACTIVIST_SPONSOR_VAT` and `ACTIVIST_SPONSOR_CODE` in `apps/backend/.env.example`.
+- CI: Add soft link to deployment configurations for deployment process variables
 
 ## 0.2.0 2026-10-13
 
