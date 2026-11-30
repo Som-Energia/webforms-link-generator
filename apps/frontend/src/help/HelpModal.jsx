@@ -25,6 +25,12 @@ const LINK_TYPES = [
     details:
       "Permet apadrinar els contractes de les persones amb qui es comparteix l'enllaç. Pots triar una caducitat d'1 dia, 7 dies o 30 dies. De moment, les dades d'apadrinament estan predefinides i no cal omplir cap formulari.",
   },
+  {
+    title: "Apadrina un contracte",
+    when: "Quan vols apadrinar un contracte amb les dades d'una sòcia concreta.",
+    details:
+      "Omple els camps NIF i Núm. de sòcia de la persona que apadrina el contracte. Tots dos són obligatoris per generar l'enllaç. Pots triar una caducitat d'1 dia, 7 dies o 30 dies.",
+  },
 ];
 
 export function HelpModal({ onClose }) {
@@ -117,9 +123,10 @@ export function HelpModal({ onClose }) {
               <li>
                 <strong>Genera l'enllaç especial que necessitis.</strong> Tria
                 la targeta corresponent i la caducitat abans de prémer{" "}
-                <em>Genera l'enllaç</em>. La targeta d'enllaç de sòcia activista
-                fa servir el mateix formulari de destí i les mateixes opcions
-                d'usuari i etiqueta de campanya que la resta.
+                <em>Genera l'enllaç</em>. A la targeta <em>Apadrina un contracte</em>,
+                omple també el NIF i el número de sòcia de qui apadrina.
+                Totes les targetes fan servir el mateix formulari de destí i les
+                mateixes opcions d'usuari i etiqueta de campanya.
               </li>
               <li>
                 <strong>Copia l'enllaç i envia'l.</strong> Fes clic al botó de
@@ -149,8 +156,9 @@ export function HelpModal({ onClose }) {
                 La caducitat depèn de l'opció que triïs:{" "}
                 <strong>bo social</strong> permet 30 minuts o 1 hora;{" "}
                 <strong>enviament de signatura</strong>, 30 minuts, 1 hora, 7
-                dies o 30 dies; i <strong>enllaç de sòcia activista</strong>, 1
-                dia, 7 dies o 30 dies. El compte enrere indica quant temps
+                dies o 30 dies; i <strong>enllaç de sòcia activista</strong> i{" "}
+                <strong>Apadrina un contracte</strong>, 1 dia, 7 dies o 30 dies.
+                El compte enrere indica quant temps
                 queda. Si un enllaç ha caducat, prem una altra vegada{" "}
                 <em>Genera l'enllaç</em> per tenir-ne un de nou.
               </li>

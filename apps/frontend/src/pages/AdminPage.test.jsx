@@ -666,6 +666,12 @@ describe("AdminPage", () => {
       within(dialog).getByText(/les dades d'apadrinament estan predefinides/)
         .textContent,
     ).toContain("1 dia, 7 dies o 30 dies");
+    const sponsorHelp = within(dialog)
+      .getByRole("heading", { name: "Apadrina un contracte" })
+      .closest("article");
+    expect(sponsorHelp.textContent).toContain("NIF i Núm. de sòcia");
+    expect(sponsorHelp.textContent).toContain("Tots dos són obligatoris");
+    expect(sponsorHelp.textContent).toContain("1 dia, 7 dies o 30 dies");
     expect(document.activeElement).toBe(
       within(dialog).getByRole("button", { name: "Tanca l'ajuda" }),
     );
