@@ -1,6 +1,6 @@
 # Change Log
 
-## Unreleased
+## 0.3.0
 
 - NEW: Add the “Enllaç de sòcia activista” card for sponsored contract links, with selectable expiration periods of 1, 7, or 30 days.
 - NEW: Generate sponsor tokens through `/sponsored-contract/token` using predefined `vat=F81129827` and `code=SociaActivista` values; keep sponsor inputs hidden until editing is supported.
